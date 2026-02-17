@@ -1,0 +1,19 @@
+(
+    world: 5,
+    level: 2,
+    name: "深度梦境",
+    description: "多层嵌套的puzzle",
+    layout: [
+        "#########",
+        "#P.E...E#",
+        "#....B..#",
+        "#......T#",
+        "#########",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: Some((6, 2)),
+    is_hidden: false,
+)

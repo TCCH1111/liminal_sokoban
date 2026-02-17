@@ -1,0 +1,20 @@
+(
+    world: 2,
+    level: 3,
+    name: "双重反射",
+    description: "复杂的镜像对称puzzle",
+    layout: [
+        "#############",
+        "#P.R.....R..#",
+        "#..B#..#B. .#",
+        "#...R...R...#",
+        "#T.....T.....#",
+        "#############",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(6),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

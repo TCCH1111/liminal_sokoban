@@ -1,0 +1,17 @@
+(
+    world: 4,
+    level: 2,
+    name: "无限走廊",
+    description: "在循环地形中精确定位箱子",
+    layout: [
+        ".........",
+        ".P..L..T.",
+        ".........",
+    ],
+    has_horizontal_loop: true,
+    has_vertical_loop: true,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

@@ -1,0 +1,18 @@
+(
+    world: 2,
+    level: 1,
+    name: "镜像入门",
+    description: "学习镜像箱子的同步推动",
+    layout: [
+        "###########",
+        "#P..X...X.T#",
+        "#.........#",
+        "###########",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(5),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

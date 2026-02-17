@@ -1,0 +1,17 @@
+(
+    world: 5,
+    level: 1,
+    name: "嵌套之门",
+    description: "进入箱子中的内部关卡",
+    layout: [
+        "#########",
+        "#P.E.B.T#",
+        "#########",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: Some((6, 1)),
+    is_hidden: false,
+)

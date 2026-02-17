@@ -1,0 +1,20 @@
+(
+    world: 6,
+    level: 1,
+    name: "群体共识",
+    description: "综合所有机制的终极puzzle",
+    layout: [
+        "#############",
+        "#P.R...S...#",
+        "#.C...L...T#",
+        "#..........#",
+        "#E...B...E.#",
+        "#############",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(6),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

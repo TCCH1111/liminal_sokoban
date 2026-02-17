@@ -1,0 +1,17 @@
+(
+    world: 1,
+    level: 1,
+    name: "苏醒",
+    description: "最简单的2x2推箱子入门",
+    layout: [
+        "#######",
+        "#P.B.T#",
+        "#######",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

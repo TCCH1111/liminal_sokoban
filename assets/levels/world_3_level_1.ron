@@ -1,0 +1,19 @@
+(
+    world: 3,
+    level: 1,
+    name: "分裂初现",
+    description: "学习分裂箱子的机制",
+    layout: [
+        "#########",
+        "#P.S..#.#",
+        "#...#..#.#",
+        "#.T.#.T#.#",
+        "#########",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

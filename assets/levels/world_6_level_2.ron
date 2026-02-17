@@ -1,0 +1,20 @@
+(
+    world: 6,
+    level: 2,
+    name: "意识碎片",
+    description: "利用净化池的高级puzzle",
+    layout: [
+        "#############",
+        "#P.R...S...#",
+        "#.G...G...T#",
+        "#..........#",
+        "#.C...L...E#",
+        "#############",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(6),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

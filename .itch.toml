@@ -1,0 +1,91 @@
+# itch.io Upload Configuration for Liminal Sokoban
+
+# Game title as it will appear on itch.io
+title = "Liminal Sokoban"
+
+# Short description (shown in game listings)
+short_description = "A psychologically twisted Sokoban puzzle game with mind-bending mechanics - Mirror synchronization, Recall undo, Loop boundaries, and more."
+
+# Long description (shown on game page)
+description = """
+Liminal Sokoban is a surreal puzzle game that deconstructs the classic Sokoban formula through six unsettling worlds.
+
+## 🎮 Core Gameplay
+Push boxes to designated goal areas, but nothing is as it seems. Each world introduces a reality-warping mechanic that fundamentally changes how puzzles work.
+
+## 🌍 Six Worlds
+1. **Awakening**: Learn the basics in liminal spaces
+2. **Mirror**: Control two boxes that move in perfect synchronization
+3. **Memory**: Record your moves; mistakes can be undone
+4. **Entrance**: Step into portals and solve nested puzzles
+5. **Twisted Space**: Navigate looping boundaries and impossible geometry
+6. **Chaos Corridor**: All mechanics collide in cryptic horror
+
+## 🕹️ Controls
+- **WASD** or **Arrow Keys**: Move
+- **R**: Reset current level
+- **T**: Undo last move
+- **M**: Return to menu
+- **Space**: Interact with portals (when available)
+
+## ✨ Features
+- 15+ handcrafted puzzle levels
+- 5 unique puzzle mechanics
+- 45° isometric perspective
+- Atmospheric minimalist visuals
+- Progressive difficulty curve
+- Complete undo system
+- Cryptic narrative hidden in level design
+
+## 🛠️ Technical
+- Built with Bevy 0.18 game engine
+- Playable in browser (WebAssembly)
+- Desktop version (Windows/Mac/Linux)
+- ~1-2 hours of gameplay
+"""
+
+# Author name
+author = "Sokoban Developer"
+
+# Game classification
+classification = "game"
+
+# Platform information (will be filled based on which version you upload)
+# platforms = ["web", "windows", "macos", "linux"]
+
+# Whether this is a paid game
+paid = false
+
+# Primary genre tag
+primary_genre = "puzzle"
+
+# Additional tags
+tags = [
+  "puzzle",
+  "sokoban",
+  "bevy",
+  "surreal",
+  "indie",
+  "atmospheric",
+  "turn-based",
+  "brain-teaser",
+  "pixel-art",
+  "3d"
+]
+
+# Game rating (PEGI/ESRB)
+rating = "unrated"
+
+# Release year
+year = 2026
+
+# Supported languages
+languages = [
+  "en",
+  "zh-Hans",
+  "zh-Hant"
+]
+
+# Minimum and recommended specs
+# min_spec = "Windows 7+, 2GB RAM, OpenGL 3.0+"
+# rec_spec = "Windows 10+, 4GB RAM, OpenGL 4.0+"

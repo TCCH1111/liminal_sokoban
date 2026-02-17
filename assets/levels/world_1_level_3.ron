@@ -1,0 +1,20 @@
+(
+    world: 1,
+    level: 3,
+    name: "回忆",
+    description: "需要多步移动才能解决的puzzle",
+    layout: [
+        "#########",
+        "#P......#",
+        "#..###..#",
+        "#...B.T.#",
+        "#..###..#",
+        "#########",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

@@ -1,0 +1,21 @@
+(
+    world: 6,
+    level: 3,
+    name: "你已经醒了",
+    description: "最终的觉醒——所有机制的完美融合",
+    layout: [
+        "#############",
+        "#P...R.L.S.E",
+        "#.#...#...#.#",
+        "#.C...G...#.#",
+        "#.#...#...#.#",
+        "#.....B....T#",
+        "#############",
+    ],
+    has_horizontal_loop: true,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(6),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

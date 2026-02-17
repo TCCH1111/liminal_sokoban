@@ -1,0 +1,21 @@
+(
+    world: 2,
+    level: 2,
+    name: "镜像空间",
+    description: "利用镜像对称解决puzzle",
+    layout: [
+        "#############",
+        "#P.....#.....#",
+        "#.#.#..#..###.#",
+        "#..X...#..#X#.#",
+        "#.#.#..#..#.#.#",
+        "#.....T#T.....#",
+        "#############",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(6),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

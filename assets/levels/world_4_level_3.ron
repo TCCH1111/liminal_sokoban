@@ -1,0 +1,18 @@
+(
+    world: 4,
+    level: 3,
+    name: "环形镜像",
+    description: "在循环地形中使用镜像对称",
+    layout: [
+        "...........",
+        ".P...R....T",
+        ".......R...",
+        "...........",
+    ],
+    has_horizontal_loop: true,
+    has_vertical_loop: false,
+    mirror_axis_x: Some(5),
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)

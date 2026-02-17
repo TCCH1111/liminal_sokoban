@@ -1,0 +1,18 @@
+(
+    world: 3,
+    level: 2,
+    name: "时间回廊",
+    description: "使用回溯功能重放移动",
+    layout: [
+        "#########",
+        "#P....B.#",
+        "#.C....T#",
+        "#########",
+    ],
+    has_horizontal_loop: false,
+    has_vertical_loop: false,
+    mirror_axis_x: None,
+    mirror_axis_y: None,
+    inner_level: None,
+    is_hidden: false,
+)
